@@ -3,7 +3,7 @@
 **Course:** Advanced Python (ICS0019)  
 **Team members:** Niki Sakvarelidze  
 **Date:** 24.05.2026  
-**Repository link:**
+**Repository link:** https://github.com/NikSak-CS/Advanced_Python_2
 
 ---
 
